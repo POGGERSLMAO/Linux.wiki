@@ -35,5 +35,5 @@ Pressing Ctrl + Z undos the last thing that you did, can be useful when doing mi
 This command shows everything that is in the file that is selected
 "cat [folder name]" 
 
-
-
+### Clear
+Clears the search history, clears so it looks like how it was when you first opened the terminal.
